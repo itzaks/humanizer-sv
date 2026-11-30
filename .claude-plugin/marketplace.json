@@ -1,18 +1,26 @@
 {
   "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
-  "name": "humanizer",
+  "name": "humanizer-sv",
   "owner": {
-    "name": "blader",
-    "url": "https://github.com/blader"
+    "name": "itzaks",
+    "url": "https://github.com/itzaks"
   },
-  "description": "Install Humanizer as a Claude plugin.",
+  "description": "Installera Humanizer (svenska) som Claude-plugin.",
   "plugins": [
     {
-      "name": "humanizer",
+      "name": "humanizer-sv",
       "source": "./",
-      "description": "Rewrite AI-sounding text so it reads like the writer without changing what it says.",
+      "description": "Skriv om svensk text som låter AI-genererad så att den låter som skribenten, utan att ändra vad den säger.",
       "license": "MIT",
-      "keywords": ["writing", "editing", "humanize", "prose", "style"]
+      "keywords": [
+        "writing",
+        "editing",
+        "humanize",
+        "prose",
+        "style",
+        "swedish",
+        "svenska"
+      ]
     }
   ]
 }

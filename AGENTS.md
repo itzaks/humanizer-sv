@@ -1,10 +1,12 @@
 # Guide for agents
 
-This file explains how to change Humanizer without breaking its package or prompt.
+This file explains how to change Humanizer-sv without breaking its package or prompt.
+
+Humanizer-sv is the Swedish variant of [blader/humanizer](https://github.com/blader/humanizer). `SKILL.md`, `README.md` and `CHANGELOG.md` are written in Swedish; this guide, code comments and validator messages stay in English.
 
 ## What this repo contains
 
-Humanizer is an agent skill written in Markdown. `SKILL.md` is the prompt that agents read. The repo has no build step.
+Humanizer-sv is an agent skill written in Markdown. `SKILL.md` is the prompt that agents read. The repo has no build step.
 
 Keep the skill portable. Do not write instructions that limit it to one or two agent tools.
 
@@ -24,7 +26,7 @@ Keep the skill portable. Do not write instructions that limit it to one or two a
 
 Keep `SKILL.md` and `README.md` in sync.
 
-- **Patterns:** Patterns are numbered from 1 without gaps, strongest and most frequent first. A new tell earns a pattern only when no existing pattern already implies it; prefer folding it into an existing pattern. If you add, remove, or renumber a pattern, update the README tables, the README section title, and every §reference. The validator derives the count from the headings and checks that README pattern names match them.
+- **Patterns:** Patterns are numbered from 1 without gaps, strongest and most frequent first. A new tell earns a pattern only when no existing pattern already implies it; prefer folding it into an existing pattern. If you add, remove, or renumber a pattern, update the README tables, the README section title (`De N mönstren`), and every §reference. The validator derives the count from the headings and checks that README pattern names match them.
 - **Version:** Keep the same version in `SKILL.md` under `metadata.version`, the first `CHANGELOG.md` heading, `.claude-plugin/plugin.json`, and `.cursor-plugin/plugin.json`. Do not add a top-level `version` field to the skill.
 - **Compatibility:** Keep install and use instructions neutral across agents. Names such as Claude Code, Cursor, OpenCode, and Codex are examples, not limits.
 - **Description:** The plugin manifests use the first sentence of the `SKILL.md` description.
@@ -32,9 +34,13 @@ Keep `SKILL.md` and `README.md` in sync.
 - **History:** Add a short `CHANGELOG.md` note for any behavior change or non-obvious fix.
 - **Checks:** Before publishing, run `python3 scripts/validate-package.py`, `npx skills add . --list`, and `claude plugin validate .`.
 
+## Porting changes from upstream
+
+The pattern numbers follow upstream, so a change to upstream pattern N usually lands in Swedish pattern N. Pull upstream with `git fetch upstream` and read its `CHANGELOG.md` and `SKILL.md` diff. Port the idea, not the English wording: write new examples in natural Swedish and drop English-only details (like hyphenated compounds, which §10 replaced with anglicisms). Patterns 8, 10, 11, 15, 20 and 21 differ most from upstream; check Swedish typography against Språkrådet's *Svenska skrivregler*.
+
 ## Writing style
 
-Use Plain Language in code comments, prompts, documentation, descriptions, validation messages, and progress reports.
+Use Plain Language (in Swedish: klarspråk) in code comments, prompts, documentation, descriptions, validation messages, and progress reports.
 
 - Lead with the main point.
 - Use common words and active voice.

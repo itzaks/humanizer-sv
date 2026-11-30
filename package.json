@@ -1,11 +1,15 @@
 {
-  "name": "humanizer",
+  "name": "humanizer-sv",
   "private": true,
-  "description": "Rewrite AI-sounding text so it reads like the writer without changing what it says.",
+  "description": "Skriv om svensk text som låter AI-genererad så att den låter som skribenten, utan att ändra vad den säger.",
   "license": "MIT",
-  "repository": "github:blader/humanizer",
-  "keywords": ["pi-package"],
+  "repository": "github:itzaks/humanizer-sv",
+  "keywords": [
+    "pi-package"
+  ],
   "pi": {
-    "skills": ["./"]
+    "skills": [
+      "./"
+    ]
   }
 }
