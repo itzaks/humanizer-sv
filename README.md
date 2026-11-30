@@ -6,7 +6,9 @@ Humanizer-sv gör AI-skriven svensk text så att den låter som om en människa 
 > Vi är otroligt glada att kunna presentera delade utkast! 🚀 I månader drunknade vårt eget team i filer som hette slutversion_v7.docx — och vi visste att det måste finnas ett bättre sätt. Nu kan två personer redigera samma dokument samtidigt, och varje ändring syns direkt för båda. Det är inte bara en funktion; det är ett helt nytt sätt att samarbeta. Kommentarer förblir förankrade i exakt den mening de refererar till, även när texten runt dem utvecklas. Och det bästa av allt? Det finns tillgängligt i dag på alla planer, helt kostnadsfritt. Låt det sjunka in.
 
 **Efter:**
-> Delade utkast finns från i dag. I månader skickade vårt eget team runt filer som hette slutversion_v7.docx, och till slut fick vi nog. Nu kan två personer redigera samma dokument samtidigt och se varandras ändringar medan de skriver. Kommentarerna sitter kvar vid meningen de gäller, även när texten runt omkring ändras. Det är gratis på alla planer.
+> Nu finns delade utkast. Vårt eget team satt i månader med en hög filer med namn som slutversion_v7.docx och fick till slut nog. Två personer kan redigera samma dokument samtidigt och ser varandras ändringar direkt. En kommentar sitter kvar på den mening den gäller, även när texten runt den skrivs om. Delade utkast finns från i dag i alla abonnemang och kostar ingenting.
+
+Efter-texten är skriven av färdigheten själv, utan handpåläggning.
 
 Humanizer-sv redigerar för mänskliga läsare. Den försöker inte lura AI-detektorer.
 
